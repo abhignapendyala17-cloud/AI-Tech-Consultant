@@ -7,3 +7,5 @@ chroma/
 *.db
 *.sqlite*
 
+task1-knowledge-brain/data/*
+!task1-knowledge-brain/data/.gitkeep
